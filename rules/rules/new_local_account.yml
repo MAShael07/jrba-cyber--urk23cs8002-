@@ -1,0 +1,17 @@
+title: New Local Account Created
+id: cyber-new-local-account-004
+status: experimental
+description: Detects useradd/new local user creation on Linux
+author: Trainee Analyst
+logsource:
+  product: linux
+  service: useradd
+detection:
+  selection:
+    event: new_user
+  condition: selection
+falsepositives:
+  - Legitimate admin provisioning
+level: high
+tags:
+  - attack.t1136.001

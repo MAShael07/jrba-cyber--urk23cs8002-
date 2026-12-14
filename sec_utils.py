@@ -11,7 +11,8 @@ MONTHS = {"Jan": 1, "Feb": 2, "Mar": 3, "Apr": 4, "May": 5, "Jun": 6,
 def parse_syslog_ts(text, year):
     """'Nov 18 02:10:03' -> datetime(year, 11, 18, 2, 10, 3). Syslog pads a one-digit day with a
     space, so 'Nov  8 02:10:03' (two spaces) is 8 November."""
-    mon, day, hms = text.split(" ")
+    # Fix 1: use .split() without argument so padded single-digit days work
+    mon, day, hms = text.split()
     h, m, s = (int(x) for x in hms.split(":"))
     return datetime(year, MONTHS[mon], int(day), h, m, s)
 
@@ -20,13 +21,15 @@ def is_private_ip(ip):
     """True only for the RFC 1918 private ranges 10.0.0.0/8, 172.16.0.0/12 and 192.168.0.0/16.
     '10.20.0.31' -> True, '172.31.5.1' -> True, '100.64.0.1' -> False, '203.0.113.45' -> False."""
     a, b, _, _ = (int(x) for x in ip.split("."))
-    return ip.startswith("10") or (a == 172 and 16 <= b <= 31) or (a == 192 and b == 168)
+    # Fix 2: check first octet == 10, not startswith("10")
+    return a == 10 or (a == 172 and 16 <= b <= 31) or (a == 192 and b == 168)
 
 
 def defang(text):
     """Make a URL, domain or IP safe to paste in a report: 'http' -> 'hxxp' and every '.' -> '[.]'.
     'http://a.b.example/x' -> 'hxxp://a[.]b[.]example/x'."""
-    return text.replace("http", "hxxp").replace(".", "[.]", 1)
+    # Fix 3: replace every dot (removed ", 1")
+    return text.replace("http", "hxxp").replace(".", "[.]")
 
 
 def url_domain(url):
@@ -42,7 +45,8 @@ def shannon_entropy(s):
         return 0.0
     n = len(s)
     counts = {ch: s.count(ch) for ch in set(s)}
-    return round(-sum(c / n * math.log10(c / n) for c in counts.values()), 2) + 0.0
+    # Fix 4: base-2 log (bits), not log10
+    return round(-sum(c / n * math.log2(c / n) for c in counts.values()), 2) + 0.0
 
 
 def levenshtein(a, b):
@@ -67,7 +71,11 @@ def roundup(x):
     """CVSS v3.1 Roundup: the smallest number with 1 decimal that is >= x.
     4.02 -> 4.1, 4.0 -> 4.0, 7.51 -> 7.6. Uses whole-number maths, so a floating-point
     result such as 4.000000001 gives 4.0."""
-    return round(x, 1)
+    # Fix 5: CVSS v3.1 roundup using whole-number math
+    i = int(round(x * 100000))
+    if i % 10000 == 0:
+        return i / 100000.0
+    return (math.floor(i / 10000) + 1) / 10.0
 
 
 def cvss_severity(score):
@@ -79,6 +87,7 @@ def cvss_severity(score):
         return "Low"
     if score < 7.0:
         return "Medium"
-    if score <= 9.0:
+    # Fix 6: 9.0 must be Critical, so use < 9.0 (not <= 9.0)
+    if score < 9.0:
         return "High"
     return "Critical"

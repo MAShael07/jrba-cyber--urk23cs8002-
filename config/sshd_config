@@ -1,0 +1,16 @@
+# /etc/ssh/sshd_config on pharm-web01 (Sembaruthi Pharmacy web server)
+# Last changed by: previous admin, March 2024
+
+Port 22
+#PermitRootLogin prohibit-password
+PermitRootLogin yes
+PubkeyAuthentication yes
+PasswordAuthentication yes
+PermitEmptyPasswords no
+MaxAuthTries 10
+X11Forwarding yes
+UsePAM yes
+ClientAliveInterval 300
+# PasswordAuthentication no   (planned, never applied)
+PasswordAuthentication no
+Subsystem sftp /usr/lib/openssh/sftp-server

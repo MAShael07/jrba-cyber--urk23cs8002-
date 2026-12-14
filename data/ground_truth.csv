@@ -1,0 +1,17 @@
+ip,activity,confirmed_by
+198.51.100.9,brute_force,SOC review 20-Nov
+203.0.113.45,brute_force,SOC review 20-Nov
+198.51.100.23,password_spray,SOC review 20-Nov
+198.51.100.50,credential_stuffing,SOC review 20-Nov
+198.51.100.51,credential_stuffing,SOC review 20-Nov
+198.51.100.52,credential_stuffing,SOC review 20-Nov
+198.51.100.53,credential_stuffing,SOC review 20-Nov
+198.51.100.54,credential_stuffing,SOC review 20-Nov
+198.51.100.55,credential_stuffing,SOC review 20-Nov
+198.51.100.56,credential_stuffing,SOC review 20-Nov
+198.51.100.57,credential_stuffing,SOC review 20-Nov
+198.51.100.58,credential_stuffing,SOC review 20-Nov
+198.51.100.59,credential_stuffing,SOC review 20-Nov
+198.51.100.60,credential_stuffing,SOC review 20-Nov
+198.51.100.61,credential_stuffing,SOC review 20-Nov
+203.0.113.77,web_attack,SOC review 20-Nov

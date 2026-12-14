@@ -1,0 +1,24 @@
+Return-Path: <arul.selvam@sembaruthl.example>
+Received: from mx1.sembaruthi.example (mx1.sembaruthi.example [10.20.0.5])
+	by mail.sembaruthi.example with ESMTP id 70F9D4; Thu, 19 Nov 2026 10:21:52 +0530
+Received: from mail.sembaruthl.example (mail.sembaruthl.example [203.0.113.88])
+	by mx1.sembaruthi.example with ESMTPS id 3AA0C9; Thu, 19 Nov 2026 10:21:50 +0530
+Authentication-Results: mx1.sembaruthi.example;
+	spf=pass (sender IP is 203.0.113.88) smtp.mailfrom=sembaruthl.example;
+	dkim=pass header.d=sembaruthl.example;
+	dmarc=pass action=none header.from=sembaruthl.example
+From: "Arul Selvam" <arul.selvam@sembaruthl.example>
+To: accounts@sembaruthi.example
+Subject: Confidential - payment needed today
+Date: Thu, 19 Nov 2026 10:21:45 +0530
+Message-ID: <cfo-1119@sembaruthl.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hi,
+
+I am in a meeting with the bank and cannot take calls. Please make a bank transfer of Rs 4,80,000
+to our new supplier today and send me the reference number. Keep this confidential until I return.
+
+Arul Selvam
+Managing Director, Sembaruthi Pharmacy

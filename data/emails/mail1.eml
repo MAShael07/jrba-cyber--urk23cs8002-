@@ -1,0 +1,57 @@
+Return-Path: <bounce-7731@mailer.cheap-bulk.example>
+Received: from mx1.sembaruthi.example (mx1.sembaruthi.example [10.20.0.5])
+	by mail.sembaruthi.example with ESMTP id 4F2A1C; Tue, 17 Nov 2026 09:12:44 +0530
+Received: from smtp.cheap-bulk.example (unknown [203.0.113.45])
+	by mx1.sembaruthi.example with ESMTP id 9B77E0; Tue, 17 Nov 2026 09:12:41 +0530
+Authentication-Results: mx1.sembaruthi.example;
+	spf=fail (sender IP is 203.0.113.45) smtp.mailfrom=mailer.cheap-bulk.example;
+	dkim=none (message not signed);
+	dmarc=fail action=none header.from=sembaruthi-pharma.example
+From: "Sembaruthi Accounts" <accounts@sembaruthi-pharma.example>
+Reply-To: sembaruthi.accounts@freemail.example
+To: priya.k@sembaruthi.example
+Subject: URGENT: Supplier GST invoice overdue - account will be suspended
+Date: Tue, 17 Nov 2026 09:12:30 +0530
+Message-ID: <a81f-4471@sembaruthi-pharma.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="==b1"
+
+--==b1
+Content-Type: multipart/alternative; boundary="==b2"
+
+--==b2
+Content-Type: text/plain; charset="utf-8"
+
+Dear Priya,
+
+Invoice 4471 from MediLink Distributors is overdue. Your supplier account will be suspended today.
+Sign in to the supplier portal immediately to clear it: https://portal.sembaruthi.example/invoices
+
+Regards,
+Accounts Team, Sembaruthi Pharmacy
+
+--==b2
+Content-Type: text/html; charset="utf-8"
+
+<html><body><p>Dear Priya,</p>
+<p>Invoice 4471 from MediLink Distributors is <b>overdue</b>. Your supplier account will be suspended today.</p>
+<p>Sign in to the supplier portal immediately to clear it:
+<a href="http://sembaruth1-portal.example/login.php?u=priya.k">https://portal.sembaruthi.example/invoices</a></p>
+<p>Regards,<br>Accounts Team, Sembaruthi Pharmacy</p></body></html>
+
+--==b2--
+
+--==b1
+Content-Type: text/html; name="Invoice_4471.html"
+Content-Disposition: attachment; filename="Invoice_4471.html"
+Content-Transfer-Encoding: base64
+
+PCEtLSBUUkFJTklORyBTQU1QTEUgLSBoYXJtbGVzcyB0ZXh0IGZpbGUgbWFkZSBmb3IgdGhlIEpS
+QkEgYXNzZXNzbWVudC4gSXQgY29udGFpbnMgbm8gc2NyaXB0LiAtLT4KPGh0bWw+PGJvZHk+PGgy
+PlNlbWJhcnV0aGkgUGhhcm1hY3kgLSBTdXBwbGllciBQb3J0YWw8L2gyPgo8cD5Zb3VyIHNlc3Np
+b24gaGFzIGV4cGlyZWQuIFNpZ24gaW4gdG8gdmlldyBpbnZvaWNlIDQ0NzEuPC9wPgo8Zm9ybSBh
+Y3Rpb249Imh0dHA6Ly9zZW1iYXJ1dGgxLXBvcnRhbC5leGFtcGxlL2NvbGxlY3QucGhwIiBtZXRo
+b2Q9InBvc3QiPgpFbWFpbDogPGlucHV0IG5hbWU9ImVtYWlsIj4gUGFzc3dvcmQ6IDxpbnB1dCBu
+YW1lPSJwYXNzIiB0eXBlPSJwYXNzd29yZCI+IDxpbnB1dCB0eXBlPSJzdWJtaXQiIHZhbHVlPSJW
+aWV3IGludm9pY2UiPgo8L2Zvcm0+PC9ib2R5PjwvaHRtbD4K
+--==b1--

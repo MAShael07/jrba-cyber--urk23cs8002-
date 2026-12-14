@@ -1,0 +1,23 @@
+Return-Path: <promo@gift-bonanza.example>
+Received: from mx1.sembaruthi.example (mx1.sembaruthi.example [10.20.0.5])
+	by mail.sembaruthi.example with ESMTP id 66A0B1; Wed, 18 Nov 2026 16:03:27 +0530
+Received: from out7.gift-bonanza.example (out7.gift-bonanza.example [198.51.100.140])
+	by mx1.sembaruthi.example with ESMTP id 1E5C33; Wed, 18 Nov 2026 16:03:25 +0530
+Authentication-Results: mx1.sembaruthi.example;
+	spf=softfail (sender IP is 198.51.100.140) smtp.mailfrom=gift-bonanza.example;
+	dkim=pass header.d=gift-bonanza.example;
+	dmarc=none header.from=gift-bonanza.example
+From: "Gift Bonanza" <promo@gift-bonanza.example>
+To: store1@sembaruthi.example
+Subject: Congratulations! You have won a Diwali bumper gift
+Date: Wed, 18 Nov 2026 16:03:20 +0530
+Message-ID: <gb-20261118-5521@gift-bonanza.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hello Store Team,
+
+Your shop has been selected for our Diwali bumper gift - a free 32-inch TV.
+Claim your gift here before stocks run out: http://gift-bonanza.example/claim?id=5521
+
+To stop these mails, reply STOP.

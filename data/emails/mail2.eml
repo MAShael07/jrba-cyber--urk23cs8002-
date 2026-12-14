@@ -1,0 +1,37 @@
+Return-Path: <orders@medilink-distributors.example>
+Received: from mx1.sembaruthi.example (mx1.sembaruthi.example [10.20.0.5])
+	by mail.sembaruthi.example with ESMTP id 51CC02; Wed, 18 Nov 2026 11:40:09 +0530
+Received: from mail.medilink-distributors.example (mail.medilink-distributors.example [192.0.2.25])
+	by mx1.sembaruthi.example with ESMTPS id 7D10AA; Wed, 18 Nov 2026 11:40:06 +0530
+Authentication-Results: mx1.sembaruthi.example;
+	spf=pass (sender IP is 192.0.2.25) smtp.mailfrom=medilink-distributors.example;
+	dkim=pass header.d=medilink-distributors.example;
+	dmarc=pass action=none header.from=medilink-distributors.example
+From: "MediLink Orders" <orders@medilink-distributors.example>
+To: purchase@sembaruthi.example
+Subject: Purchase order 8812 - delivery on Friday
+Date: Wed, 18 Nov 2026 11:40:01 +0530
+Message-ID: <po-8812@medilink-distributors.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="==c1"
+
+--==c1
+Content-Type: text/plain; charset="utf-8"
+
+Hello Purchase Team,
+
+Thank you for purchase order 8812. The items are packed and will reach your Salem store on Friday.
+The order details are attached. You can also track it on https://medilink-distributors.example/track/8812
+
+Regards,
+Ramesh, MediLink Distributors
+
+--==c1
+Content-Type: text/csv; name="PO_8812.csv"
+Content-Disposition: attachment; filename="PO_8812.csv"
+Content-Transfer-Encoding: base64
+
+cG9fbnVtYmVyLGl0ZW0scXR5LHVuaXRfcHJpY2UKODgxMixQYXJhY2V0YW1vbCA1MDAgbWcgc3Ry
+aXAsNDAwLDE4LjUwCjg4MTIsT1JTIHNhY2hldCw2MDAsMjEuMDAKODgxMixWaXRhbWluIEMgNTAw
+IG1nIHN0cmlwLDI1MCwzMi4wMAo=
+--==c1--
